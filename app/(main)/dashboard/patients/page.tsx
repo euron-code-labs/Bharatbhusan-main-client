@@ -1,0 +1,8 @@
+export default function PatientsPage() {
+  return (
+    <main className="mx-auto max-w-6xl px-4 py-8 sm:px-6">
+      <h1 className="mb-4 text-2xl font-bold text-slate-900">Patients</h1>
+      <p className="text-slate-600">Patient list will be loaded from the backend.</p>
+    </main>
+  );
+}
